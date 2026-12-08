@@ -12,6 +12,9 @@ site that leaves the policy text unchanged.
 
 ### Added
 
+- `app-ads.txt` at the site root, listing the EVAPPS4U AdMob publisher ID
+  (`pub-8425339312008711`), so AdMob can verify our apps. This domain is the
+  developer website on the Google Play listings.
 - Google Play Billing and Google User Messaging Platform under Third-Party
   Services, in all 12 languages.
 - "Your Consent Choices" and "In-App Purchases" sections, and two matching
