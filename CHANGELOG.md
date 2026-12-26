@@ -12,6 +12,11 @@ site that leaves the policy text unchanged.
 
 ### Added
 
+- Two sentences under Permissions, in all 12 languages: apps that download
+  content (such as published lottery results) send no personal information,
+  and a photo taken to read something (such as a paper ticket) is processed
+  on the device, deleted after reading and never uploaded. Last Updated is
+  now December 26, 2026.
 - `app-ads.txt` at the site root, listing the EVAPPS4U AdMob publisher ID
   (`pub-8425339312008711`), so AdMob can verify our apps. This domain is the
   developer website on the Google Play listings.
