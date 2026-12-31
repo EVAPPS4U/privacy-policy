@@ -12,6 +12,14 @@ site that leaves the policy text unchanged.
 
 ### Added
 
+- "Children's Privacy" section, in all 12 languages: apps made for children
+  (such as Math Practice) show no ads, include no advertising or analytics
+  services, ask for no personal information, keep progress on the device,
+  process voice on the device, and sell only through Google Play. Includes the
+  under-13 statement and how to ask for deletion.
+- A microphone paragraph under Permissions: voice input is turned into text on
+  the device, and no audio is recorded, kept or sent. A matching Summary
+  bullet. Last Updated is now December 31, 2026.
 - Two sentences under Permissions, in all 12 languages: apps that download
   content (such as published lottery results) send no personal information,
   and a photo taken to read something (such as a paper ticket) is processed
@@ -27,6 +35,8 @@ site that leaves the policy text unchanged.
 
 ### Changed
 
+- AdMob is described as used by "some of our Apps" rather than all of them,
+  in the intro, the Permissions internet note and the Summary.
 - "Last Updated" is now November 24, 2026 on every page.
 
 ### Fixed
