@@ -37,6 +37,12 @@ site that leaves the policy text unchanged.
 
 ### Changed
 
+- Children's Privacy, in all 12 languages: "no analytics services" now reads
+  no analytics service "of our own", and says that where an app shows ads or
+  sells in-app purchases, Google's ad and purchase services receive limited
+  device, ad and purchase information to provide, measure and secure them,
+  under Google's Privacy Policy. (The Play Billing Library carries Google's
+  own logging, so even an app with no ads sends Google some data.)
 - AdMob is described as used by "some of our Apps" rather than all of them,
   in the intro, the Permissions internet note and the Summary.
 - "Last Updated" is now November 24, 2026 on every page.
