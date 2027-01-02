@@ -12,6 +12,11 @@ site that leaves the policy text unchanged.
 
 ### Added
 
+- iPhone, in all 12 languages: the Apple App Store under Third-Party Services,
+  In-App Purchases (bought under the Apple Account, restored on another device,
+  refunds handled by Apple) and the Summary. Children's Privacy now names both
+  stores, and says a parent can approve on iPhone through Ask to Buy. Last
+  Updated is now January 1, 2027.
 - "Children's Privacy" section, in all 12 languages, for apps made for
   children as well as adults (such as Math Practice and Sumtrek), which treat
   every user as a child: no ads, or only AdMob ads set up for children (rated
@@ -49,6 +54,9 @@ site that leaves the policy text unchanged.
 
 ### Fixed
 
+- The iOS step under Ad Personalization, in all 12 languages, now points to
+  Privacy & Security > Tracking. The old step (Apple Advertising) only changes
+  Apple's own ads, not AdMob's.
 - Language links pointed at `/privacy-policy/<lang>/`, which 404s on the
   custom domain. They now point at `/<lang>/`.
 
